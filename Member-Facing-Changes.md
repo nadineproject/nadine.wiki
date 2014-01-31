@@ -4,3 +4,5 @@
 * Add a notification to members option for calendar (and possibly other elements? closures?)
 * Regular updates of Nadine text to ensure we are up-to-date. 
 * Add documents into Nadine, such as the Member Agreement and Key Holding Agreement.
+* Sort function in Nadine for members to search for other members by name.
+* Nadine to highlight referrals in some way? 
