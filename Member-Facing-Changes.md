@@ -8,3 +8,4 @@
 * Nadine to highlight referrals in some way? 
 * Member profile to highlight team activity as well as individual activity. 
 * Make the member profile prettier!
+* Auto-un-flag members who enter valid billing profiles via usa epay. 
