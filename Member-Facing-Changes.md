@@ -6,3 +6,4 @@
 * Add documents into Nadine, such as the Member Agreement and Key Holding Agreement.
 * Sort function in Nadine for members to search for other members by name.
 * Nadine to highlight referrals in some way? 
+* Member profile to highlight team activity as well as individual activity. 
