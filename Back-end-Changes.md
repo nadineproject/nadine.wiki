@@ -1,9 +1,8 @@
 The following are changes we'd like to see made to the back-end of Nadine in order to help with the Staff use as of January 2014:
 
-* Move mailing list to Mailgun.
+* Improve security on iPad (make sure you can only log in from a set of IP addresses)
 * Automatically remove inactive members from mailing list.
-* Authenticate on iPad (currently requires staff login)
-* New member orientation tasks
+* To Do list: New Member Orientation
 * Membership notes on individual members (life events, updates, etc. that can be updated over time)
 * Here Today page.
 * Page with all members with their last day in (to determine if someone has been paying for membership and not coming in for a long period of time).
@@ -11,6 +10,7 @@ The following are changes we'd like to see made to the back-end of Nadine in ord
 * Quarterly billing report generation 
 * Auto-nag email about member paperwork.
 * Include a membership count on the membership graph.
+* Move mailing list to Mailgun.
 
 COMPLETED:
 * Django 1.6 upgrade
