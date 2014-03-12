@@ -7,7 +7,7 @@ The following are changes we'd like to see made to the back-end of Nadine in ord
 * Here Today page.
 * Page with all members with their last day in (to determine if someone has been paying for membership and not coming in for a long period of time).
 * Quarterly membership report generation (new members, departing members, etc.)
-* Quarterly billing report generation 
+* Quarterly billing report generation. 
 * Auto-nag email about member paperwork.
 * Include a membership count on the membership graph.
 * Move mailing list to Mailgun.
