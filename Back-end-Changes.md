@@ -12,6 +12,7 @@ The following are changes we'd like to see made to the back-end of Nadine in ord
 * Page with all members with their last day in (to determine if someone has been paying for membership and not coming in for a long period of time).
 * Quarterly membership report generation (new members, departing members, etc.)
 * Quarterly billing report generation 
+* Auto-nag email about member paperwork.
 
 COMPLETED:
 * Push-button emails to individual members (welcome, new membership, etc.)
