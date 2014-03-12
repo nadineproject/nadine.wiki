@@ -9,6 +9,7 @@
 * Auto-un-flag members who enter valid billing profiles. 
 * Allow members to disable auto-billing. 
 * Topical mailing lists?
+* Error messages can be improved to be more specific to the error made.
 
 COMPLETED
 * Enable a chat feature.
