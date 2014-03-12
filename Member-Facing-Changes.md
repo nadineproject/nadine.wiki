@@ -10,6 +10,7 @@
 * Allow members to disable auto-billing. 
 * Topical mailing lists?
 * Error messages can be improved to be more specific to the error made.
+* Member management tools: track membership type vs. frequency of use
 
 COMPLETED
 * Enable a chat feature.
