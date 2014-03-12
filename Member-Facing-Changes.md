@@ -7,6 +7,7 @@
 * Nadine to highlight referrals in some way? Family tree idea. Connected to the idea of "ongoing notes" on members.
 * Member profile to highlight team activity as well as individual activity. 
 * Auto-un-flag members who enter valid billing profiles. 
+* Allow members to disable auto-billing. 
 * Topical mailing lists?
 
 COMPLETED
