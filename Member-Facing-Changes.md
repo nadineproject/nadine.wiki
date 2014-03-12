@@ -4,7 +4,7 @@
 * Add a notification to members option for calendar (and possibly other elements? closures?)
 * Add documents into Nadine, such as the signed Member Agreement and Key Holding Agreement (JPG).
 * Regular updates of Nadine text to ensure we are up-to-date. 
-* Nadine to highlight referrals in some way? 
+* Nadine to highlight referrals in some way? Family tree idea. Connected to the idea of "ongoing notes" on members.
 * Member profile to highlight team activity as well as individual activity. 
 * Make the member profile prettier!
 * Auto-un-flag members who enter valid billing profiles. 
