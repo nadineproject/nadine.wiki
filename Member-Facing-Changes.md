@@ -1,5 +1,6 @@
 * Sort & search functions in Nadine for members to search for other members by name.
 * Event calendar that links to Meetup, Facebook, etc. 
+* Auto-email members a 3-month check-in email. 
 * Condense tabs on menu - get rid of "tags" and make member options nested into sub-menus
 * Add a notification to members option for calendar (and possibly other elements? closures?)
 * Add documents into Nadine, such as the signed Member Agreement and Key Holding Agreement (JPG).
