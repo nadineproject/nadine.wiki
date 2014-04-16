@@ -4,7 +4,6 @@ The following are changes we'd like to see made to the back-end of Nadine in ord
 * Automatically remove inactive members from mailing list.
 * Install analytics on the back end
 * Membership notes on individual members (life events, updates, etc. that can be updated over time)
-* Here Today page.
 * Page with all members with their last day in (to determine if someone has been paying for membership and not coming in for a long period of time).
 * Quarterly membership report generation (new members, departing members, etc.)
 * Quarterly billing report generation. 
@@ -13,6 +12,8 @@ The following are changes we'd like to see made to the back-end of Nadine in ord
 * Move mailing list to Mailgun.
 
 COMPLETED:
+* Here Today page.
+* To Do list: New Member Orientation
 * Django 1.6 upgrade
 * Move over to Moe - Django + NgenX (from Apache)
 * Push-button emails to individual members (welcome, new membership, etc.)
