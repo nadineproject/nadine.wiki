@@ -2,7 +2,7 @@ The following are changes we'd like to see made to the back-end of Nadine in ord
 
 * Improve security on iPad (make sure you can only log in from a set of IP addresses)
 * Automatically remove inactive members from mailing list.
-* To Do list: New Member Orientation
+* Install analytics on the back end
 * Membership notes on individual members (life events, updates, etc. that can be updated over time)
 * Here Today page.
 * Page with all members with their last day in (to determine if someone has been paying for membership and not coming in for a long period of time).
