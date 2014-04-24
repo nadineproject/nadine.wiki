@@ -5,6 +5,7 @@ The following are changes we'd like to see made to the back-end of Nadine in ord
 * Make sure that Celery sends an alert when it goes down.
 * Improve security on iPad (make sure you can only log in from a set of IP addresses)
 * Automatically remove inactive members from mailing list.
+* After editing member information, return to staff screen instead of admin screen
 * Membership notes on individual members (life events, updates, etc. that can be updated over time)
 * Page with all members with their last day in (to determine if someone has been paying for membership and not coming in for a long period of time).
 * Quarterly membership report generation (new members, departing members, etc.)
