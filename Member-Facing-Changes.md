@@ -9,6 +9,7 @@
 * Auto-un-flag members who enter valid billing profiles. 
 * Allow members to disable auto-billing. 
 * Member management tools: track membership type vs. frequency of use
+* Highlight member anniversaries in a fun & simple way
 
 COMPLETED
 * Error messages can be improved to be more specific to the error made.
