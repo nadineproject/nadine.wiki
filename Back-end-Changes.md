@@ -3,6 +3,7 @@ The following are changes we'd like to see made to the back-end of Nadine in ord
 * Fix the bug that breaks Celery when email subjects are too long
 * Polish Celery so that if it ever goes down, it remembers which emails it still needs to send
 * Make sure that Celery sends an alert when it goes down.
+* Date-order the billing page
 * Improve security on iPad (make sure you can only log in from a set of IP addresses)
 * Automatically remove inactive members from mailing list.
 * After editing member information, return to staff screen instead of admin screen
