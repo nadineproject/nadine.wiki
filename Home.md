@@ -1,5 +1,4 @@
-Welcome to the nadine wiki! 
+Welcome to the Nadine wiki! 
 
- - [Back-end Changes](Back-end-Changes) = see what we're working on behind the scenes.
- - [Member facing changes page](Member-Facing-Changes) = What members are asking for. 
- - [Summer of Code Love](summerofcodelove) = What Jacob wants to do after his summer at The Red Victorian working on Modernomads.
+Nadine is an open source software project developed at Office Nomads to help handle daily operations of the space. It manages the online member interaction with the space. For more information on Nadine, go to http://nadineproject.org/
+
