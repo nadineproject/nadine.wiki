@@ -40,6 +40,14 @@ At this point all the table names are changed and nothing will work.
 
 `./manage.py migrate --fake`
 
+### Reconnect your Member Tags
+
+Changing the app name causes all of the member tags to have the wrong content type.  You need to update the table to the new content type.  I'm sure there is a nice slick way to do this in a migration but this SQL works for me.
+
+`psql`
+
+`update taggit_taggeditem set content_type_id = (select id from django_content_type where app_label='nadine' and name = 'member');`
+
 ## Troubleshooting
 
 I ran in to a few hang-ups along the way and it was usually related to old .pyc files laying around.  Clean all those out to make sure you are executing the code you think you are.  Since we are in the weeds here, Django doesn't always do what you would expect and clean up for you.  
