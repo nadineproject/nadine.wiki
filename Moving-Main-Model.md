@@ -34,6 +34,10 @@ At this point all the table names are changed and nothing will work.
 
 ### Go back to HEAD and finish the migration
 
+`cd ~/Code/nadine`
+
+`git pull`
+
 `./manage.py migrate --fake`
 
 ## Troubleshooting
