@@ -2,6 +2,8 @@
 
 I've been wanting to remove some legacy cruft for a long time but it's ugly and the migration isn't all that easy.  The goal is to move staff/models.py to nadine/models.py to follow current Django conventions.  This is tricky because the table names are based on the model so they all need to be renamed.  Further complicating things is that the order must be precisely right.
 
+Now that all is said and done it's clear this was not the way to go about this migration, but it's done.  I'm happy to walk anyone through these steps if there is in fact someone out there using Nadine in production. --Jacob
+
 ## Step-by-step guide to this migration
 
 ### Upgrade Django to 1.7.4
