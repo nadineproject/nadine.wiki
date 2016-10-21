@@ -1,6 +1,7 @@
 ## Releases
 
 * 1.5 (complete) = Major refactoring of base models and templates.
+* 1.6 (soon)
 * 2.0 (End of 2016) = Room booking, event calendar, Multiple sites supported
 
 ## TODO
