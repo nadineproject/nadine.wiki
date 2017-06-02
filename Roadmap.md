@@ -1,19 +1,14 @@
 ## Releases
 
-* 1.5 (complete) = Major refactoring of base models and templates.
-* 1.6 (December 2016) = Redesign of the member application (mobile friendly) and the introduction of organizations.
-* 2.0 (Mid of 2017) = Room booking, event calendar, Expanded membership models
+* 1.5 (September 2016) = Major refactoring of base models and templates.
+* 1.6 (December 2016) = Redesign of the member application and the introduction of organizations.
+* 1.7 (January 2017) = Room booking and event calendar.
+* 1.8 (February 2017) = Site wide mobile friendly design.
+* 2.0 (Mid of 2017) = Expanded membership models and updated billing engine.
 
 ## TODO
-* Introduce Organization model
-* Refactor resource allowance
-* Native calendaring
-* Room bookings
 * Reimplement mailing lists using Mailgun
-* Staff/Info email management
-
-### Misc
-* Ditch Site framework for simple settings
+* Staff/Info email management (Comlink)
 
 ### Mail Handling
 * New model to store incoming staff/info emails
@@ -21,4 +16,3 @@
 * New model to discuss incoming emails before a response is sent out
 * Tie messages to users via email address
 * Views to search old emails
-
