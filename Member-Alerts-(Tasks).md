@@ -30,9 +30,9 @@ Certain actions trigger specific Member Alerts (tasks) to be created for a user.
 
 System alerts can only be resolved automatically when the system detects the issue has been resolved.
 
+ - UPLOAD_PHOTO
  - MEMBER_INFO
  - MEMBER_AGREEMENT
- - UPLOAD_PHOTO
  - KEY_AGREEMENT
  - STALE_MEMBER
 
@@ -51,36 +51,48 @@ These alerts apply to members even if they are inactive.
   - Checks for ending membership
     - Triggers Ending Membership
   - Checks for stale members
-     - Creates STALE_MEMBER Alert
+     - Creates STALE_MEMBER alert
 - **Ending Membership**
   - Checks if the profile has a photo
     - Resolves POST_PHOTO
     - Creates REMOVE_PHOTO
 - **New Membership**
   - Checks for missing Membership Information file
-    - Creates PAPERWORK and MEMBER_INFO
+    - Creates PAPERWORK and MEMBER_INFO alerts
   - Checks for missing Membership Agreement file
-    - Creates MEMBER_AGREEMENT
+    - Creates MEMBER_AGREEMENT alert
   - Checks for missing profile photo
     - Creates TAKE_PHOTO and UPLOAD_PHOTO
-  - Creates POST_PHOTO and ORIENTATION
+  - Creates POST_PHOTO and ORIENTATION alerts
 - **Profile Save**
   - Checks for profile photo
-    - Resolves TAKE_PHOTO
-    - Resolves UPLOAD_PHOTO
+    - Resolves TAKE_PHOTO alert
+    - Resolves UPLOAD_PHOTO alert
 - **File Upload**
   - Checks for Membership Information file
-    - Resolves PAPERWORK
-    - Resolves MEMBER_INFO
+    - Resolves PAPERWORK alert
+    - Resolves MEMBER_INFO alert
   - Checks for Membership Agreement file
-    - Resolves MEMBER_AGREEMENT
+    - Resolves MEMBER_AGREEMENT alert
   - Checks for Key Agreement file
-    - Resolves KEY_AGREEMENT
+    - Resolves KEY_AGREEMENT alert
 - **Sign In**
-  - Resolves STALE_MEMBER
+  - Resolves STALE_MEMBER alert
 - **New Desk**
+  - Resolve RETURN_DESK_KEY alert
+  - Create ASSIGN_CABINET alert
 - **Ending Desk**
+  - Resolve ASSIGN_CABINET alert
+  - Create RETURN_DESK_KEY alert
 - **New Key**
+  - Resolve RETURN_DOOR_KEY alert
+  - Check for Key Agreement file
+    - Create KEY_AGREEMENT alert
 - **Ending Key**
+  - Create RETURN_DOOR_KEY alert
 - **New Mail**
+  - Resolve REMOVE_MAILBOX alert
+  - Create ASSIGN_MAILBOX alert
 - **Ending Mail**
+  - Resolve ASSIGN_MAILBOX alert
+  - Create REMOVE_MAILBOX alert
