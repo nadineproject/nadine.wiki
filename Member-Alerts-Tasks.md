@@ -11,6 +11,23 @@ You can view all open Member Alerts in the staff:task page.
 - **Assigned:** The task is not completed, but will be by a specific team member.
 - **Notes:** You can save notes about a task.  Example: Waiting on photo for haircut appointment.  When muting a task the note is required to indicate why it was not completed.
 
+## Alerts
+ - PAPERWORK: Received Paperwork
+ - MEMBER_INFO: Enter & File Member Information
+ - MEMBER_AGREEMENT: Sign Membership Agreement
+ - TAKE_PHOTO: Take Photo
+ - UPLOAD_PHOTO: Upload Photo
+ - POST_PHOTO: Print & Post Photo
+ - ORIENTATION: New Member Orientation
+ - KEY_AGREEMENT: Key Training & Agreement
+ - STALE_MEMBER: Stale Membership
+ - ASSIGN_CABINET: Assign a File Cabinet
+ - ASSIGN_MAILBOX: Assign a Mailbox
+ - REMOVE_PHOTO: Remove Picture from Wall
+ - RETURN_DOOR_KEY: Take Back Keycard
+ - RETURN_DESK_KEY: Take Back File Cabinet Key
+ - REMOVE_MAILBOX: Remove Mailbox
+
 ## Triggers
 
 - **Periodic Check**
