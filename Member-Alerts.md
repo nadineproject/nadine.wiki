@@ -7,3 +7,4 @@ Certain actions trigger specific Member Alerts (tasks) to be created for a user.
 - **Resolve:** Indicates a task has been completed. Example: The photo has been taken down.
 - **Mute:**. Indicates the task was not, and will not be completed.  Example:  We are going to leave the photo up.
 - **Assigned:** The task is not completed, but will be by a specific team member.
+- **Notes:** You can save notes about a task.  Example: Waiting on photo for haircut appointment.  When muting a task the note is required to indicate why it was not completed.
