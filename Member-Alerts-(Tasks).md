@@ -46,6 +46,8 @@ These alerts apply to members even if they are inactive.
 
 ## Triggers
 
+The following is a complete list of the various trigger actions and what the resulting actions of that trigger are.
+
 - **Periodic Check**
   - Runs every hour (crontab)
   - Checks for ending membership
