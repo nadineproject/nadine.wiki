@@ -47,11 +47,11 @@ These alerts apply to members even if they are inactive.
 ## Triggers
 
 - **Periodic Check**
- - Runs every hour (crontab)
- - Checks for ending membership
-  - Triggers Ending Membership
- - Checks for stale members
-   - Creates STALE_MEMBER Alert
+  - Runs every hour (crontab)
+  - Checks for ending membership
+    - Triggers Ending Membership
+  - Checks for stale members
+     - Creates STALE_MEMBER Alert
 - **Ending Membership**
   - Checks if the profile has a photo
     - Resolves POST_PHOTO
@@ -65,5 +65,22 @@ These alerts apply to members even if they are inactive.
     - Creates TAKE_PHOTO and UPLOAD_PHOTO
   - Creates POST_PHOTO and ORIENTATION
 - **Profile Save**
+  - Checks for profile photo
+    - Resolves TAKE_PHOTO
+    - Resolves UPLOAD_PHOTO
 - **File Upload**
+  - Checks for Membership Information file
+    - Resolves PAPERWORK
+    - Resolves MEMBER_INFO
+  - Checks for Membership Agreement file
+    - Resolves MEMBER_AGREEMENT
+  - Checks for Key Agreement file
+    - Resolves KEY_AGREEMENT
 - **Sign In**
+  - Resolves STALE_MEMBER
+- **New Desk**
+- **Ending Desk**
+- **New Key**
+- **Ending Key**
+- **New Mail**
+- **Ending Mail**
