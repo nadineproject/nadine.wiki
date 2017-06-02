@@ -2,8 +2,6 @@
 
 Certain actions trigger specific Member Alerts (tasks) to be created for a user.  For example, when a new user is entered in to the system, an alert to take the person's photo is created.  When a new user without a photo signs in for the day, an email is sent out to the team to perform the task.  When a member's membership ends, an alert is created to take their photo down from the wall.  
 
-You can view all open Member Alerts in the staff:task page.
-
 ## Resolving, Muting, and Assigning
 
 - **Resolve:** Indicates a task has been completed. Example: The photo has been taken down.
@@ -50,7 +48,12 @@ These alerts apply to members even if they are inactive.
 
 - **Periodic Check**
   - Runs every hour (crontab)
-  - Checks for exiting members
-    - triggers Exiting Member
+  - Checks for exiting membership
+    - Triggers Exiting Membership
   - Checks for stale members
     - Creates STALE_MEMBER Alert
+- **Exiting Membership**
+- **New Membership**
+- **Profile Save**
+- **File Upload**
+- **Sign In**
