@@ -28,6 +28,24 @@ You can view all open Member Alerts in the staff:task page.
  - RETURN_DESK_KEY: Take Back File Cabinet Key
  - REMOVE_MAILBOX: Remove Mailbox
 
+## System Alerts
+
+System alerts can only be resolved automatically when the system detects the issue has been resolved.
+
+ - MEMBER_INFO
+ - MEMBER_AGREEMENT
+ - UPLOAD_PHOTO
+ - KEY_AGREEMENT
+ - STALE_MEMBER
+
+## Persistant Alerts
+
+These alerts apply to members even if they are inactive.  
+ - REMOVE_PHOTO
+ - RETURN_DOOR_KEY
+ - RETURN_DESK_KEY
+ - REMOVE_MAILBOX
+
 ## Triggers
 
 - **Periodic Check**
