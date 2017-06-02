@@ -47,11 +47,11 @@ These alerts apply to members even if they are inactive.
 ## Triggers
 
 - **Periodic Check**
-  - Runs every hour (crontab)
-  - Checks for ending membership
-    - Triggers Ending Membership
-  - Checks for stale members
-    - Creates STALE_MEMBER Alert
+ - Runs every hour (crontab)
+ - Checks for ending membership
+  - Triggers Ending Membership
+ - Checks for stale members
+   - Creates STALE_MEMBER Alert
 - **Ending Membership**
   - Checks if the profile has a photo
     - Resolves POST_PHOTO
