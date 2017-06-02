@@ -48,12 +48,22 @@ These alerts apply to members even if they are inactive.
 
 - **Periodic Check**
   - Runs every hour (crontab)
-  - Checks for exiting membership
-    - Triggers Exiting Membership
+  - Checks for ending membership
+    - Triggers Ending Membership
   - Checks for stale members
     - Creates STALE_MEMBER Alert
-- **Exiting Membership**
+- **Ending Membership**
+  - Checks if the profile has a photo
+    - Resolves POST_PHOTO
+    - Creates REMOVE_PHOTO
 - **New Membership**
+  - Checks for missing Membership Information file
+    - Creates PAPERWORK and MEMBER_INFO
+  - Checks for missing Membership Agreement file
+    - Creates MEMBER_AGREEMENT
+  - Checks for missing profile photo
+    - Creates TAKE_PHOTO and UPLOAD_PHOTO
+  - Creates POST_PHOTO and ORIENTATION
 - **Profile Save**
 - **File Upload**
 - **Sign In**
