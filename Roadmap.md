@@ -1,8 +1,8 @@
 ## Releases
 
 * 1.5 (complete) = Major refactoring of base models and templates.
-* 1.6 (soon)
-* 2.0 (End of 2016) = Room booking, event calendar, Multiple sites supported
+* 1.6 (December 2016) = Redesign of the member application (mobile friendly) and the introduction of organizations.
+* 2.0 (Mid of 2017) = Room booking, event calendar, Expanded membership models
 
 ## TODO
 * Introduce Organization model
@@ -21,5 +21,4 @@
 * New model to discuss incoming emails before a response is sent out
 * Tie messages to users via email address
 * Views to search old emails
-
 
