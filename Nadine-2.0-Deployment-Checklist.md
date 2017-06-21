@@ -3,4 +3,3 @@
     ```./manage.py migrate```
 - Generate new bills:
     ```./manage.py generate_bills --regenerate --retroactive```
-- Upload new Documents for signing
