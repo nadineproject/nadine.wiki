@@ -17,6 +17,7 @@ Certain actions trigger specific Member Alerts (tasks) to be created for a user.
  - UPLOAD_PHOTO: Upload Photo
  - POST_PHOTO: Print & Post Photo
  - ORIENTATION: New Member Orientation
+ - ONE_MONTH: One Month Check-in
  - KEY_AGREEMENT: Key Training & Agreement
  - STALE_MEMBER: Stale Membership
  - ASSIGN_CABINET: Assign a File Cabinet
@@ -54,6 +55,8 @@ The following is a complete list of the various trigger actions and what the res
     - Triggers Ending Membership
   - Checks for stale members
      - Creates STALE_MEMBER alert
+  - Checks for new members who have been here one month
+     - Creates ONE_MONTH alert
 - **Ending Membership**
   - Checks if the profile has a photo
     - Resolves POST_PHOTO
