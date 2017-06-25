@@ -4,7 +4,7 @@ At the heart of Nadine is the billing engine where bills are created based on th
 
 A BillingBatch is a model that generates the bills, associates the subscriptions and activity, and keeps a record for each time it's run. 
 
-### Daily Operation
+### Daily Operation (4AM by CRONTAB)
 
   - Run for every day since the last successful batch run
     - For every active ResourceSubscription not attached to a bill:
