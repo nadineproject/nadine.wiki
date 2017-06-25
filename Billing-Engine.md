@@ -1,5 +1,3 @@
-# Billing Engine
-
 At the heart of Nadine is the billing engine where bills are created based on the member subscriptions and usage activity.
 
 ## Billing Batch
