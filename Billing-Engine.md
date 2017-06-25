@@ -11,8 +11,9 @@ A BillingBatch is a model that generates the bills, associates the subscriptions
   - Run for every day since the last successful batch run
     - For every active ResourceSubscription not attached to a bill:
       - Calculate the period start and end from the subscription membership and bill_day
-      - Get or create an open bill associated with the subscription's payor and date
+      - Get or create an open bill associated with the payor and period
       - Add this subscription to a bill
     - For every CoworkingDay not attached to a bill:
-      - Get or create an open bill associated with the day's payor and date
+      - Get or create an open bill associated with the payor and visit date
       - Add this day to the bill
+    - Close all open bills that end on this day
