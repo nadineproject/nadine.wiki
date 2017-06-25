@@ -1,5 +1,3 @@
-# Member Alerts
-
 Certain actions trigger specific Member Alerts (tasks) to be created for a user.  For example, when a new user is entered in to the system, an alert to take the person's photo is created.  When a new user without a photo signs in for the day, an email is sent out to the team to perform the task.  When a member's membership ends, an alert is created to take their photo down from the wall.  
 
 ## Resolving, Muting, and Assigning
