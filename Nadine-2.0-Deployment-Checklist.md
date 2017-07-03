@@ -1,5 +1,5 @@
 ## The following needs to be done when we deploy Nadine 2.0
 - Migrate Data:
     ```./manage.py migrate```
-- Generate new bills:
-    ```./manage.py generate_bills --regenerate --retroactive```
+- Run the Billing Batch:
+    ```./manage.py billing_batch_run --delete-open```
