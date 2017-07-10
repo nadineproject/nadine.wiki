@@ -87,6 +87,8 @@ The following is a complete list of the various trigger actions and what the res
     - Announce free trial
     - Send introduction
     - Subscribe to newsletter
+  - Check for open alerts
+    - Send manage member email to team
 - **New Desk**
   - Resolve RETURN_DESK_KEY alert
   - Create ASSIGN_CABINET alert
