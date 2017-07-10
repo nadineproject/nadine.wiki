@@ -67,6 +67,8 @@ The following is a complete list of the various trigger actions and what the res
   - Checks for missing profile photo
     - Creates TAKE_PHOTO and UPLOAD_PHOTO
   - Creates POST_PHOTO and ORIENTATION alerts
+  - Subscribe to all opt_out mailing lists
+  - Invite to Slack
 - **Profile Save**
   - Checks for profile photo
     - Resolves TAKE_PHOTO alert
@@ -81,6 +83,10 @@ The following is a complete list of the various trigger actions and what the res
     - Resolves KEY_AGREEMENT alert
 - **Sign In**
   - Resolves STALE_MEMBER alert
+  - Check for first sign-in
+    - Announce free trial
+    - Send introduction
+    - Subscribe to newsletter
 - **New Desk**
   - Resolve RETURN_DESK_KEY alert
   - Create ASSIGN_CABINET alert
